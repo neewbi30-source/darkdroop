@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0a0a0c">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="description" content="DARKDROOP — Elf Underground. Warehouse bass, folk warmth, machine logic.">
   <link rel="canonical" href="https://neewbi30-source.github.io/darkdroop/">
   <title>DARKDROOP — Elf Underground</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,6 +15,263 @@
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
-  <p>PLACEHOLDER</p>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo glitch" data-text="DARKDROOP">DARKDROOP</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="nav-menu">
+      <a href="#drfoss">Dr. Foss</a>
+      <a href="#listen">Listen</a>
+      <a href="#manifest">Manifest</a>
+      <a href="#terminal">Signal</a>
+      <a href="#strains">Strains</a>
+      <a href="#gallery">Visions</a>
+      <a href="#join" class="nav-cta">Join</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">// ELF UNDERGROUND · EST. IN THE FOG</p>
+          <h1 class="hero-title">
+            <span class="line">DARK</span>
+            <span class="line accent">DROOP</span>
+          </h1>
+          <p class="hero-sub">Folk warmth meets machine logic. Warehouse bass for elves who never sleep.</p>
+          <div class="hero-actions">
+            <a href="#listen" class="btn btn-primary">Listen to Dr. Foss</a>
+            <a href="#terminal" class="btn btn-ghost">Read the signal</a>
+          </div>
+        </div>
+
+        <div class="hero-frame" id="hero-frame" aria-hidden="true">
+          <svg viewBox="0 0 300 360" class="elf-mark">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff2bd6"/>
+                <stop offset="1" stop-color="#23f0ff"/>
+              </linearGradient>
+            </defs>
+            <!-- hood -->
+            <path d="M150 20 L262 300 L38 300 Z" fill="none" stroke="url(#g1)" stroke-width="3"/>
+            <path d="M150 60 L232 285 L68 285 Z" fill="rgba(255,43,214,0.06)" stroke="rgba(35,240,255,0.35)" stroke-width="1"/>
+            <!-- ears -->
+            <path d="M92 190 L20 140 L100 215 Z" fill="none" stroke="#23f0ff" stroke-width="2"/>
+            <path d="M208 190 L280 140 L200 215 Z" fill="none" stroke="#23f0ff" stroke-width="2"/>
+            <!-- eyes -->
+            <rect x="112" y="196" width="26" height="6" fill="#ff2bd6" class="eye"/>
+            <rect x="162" y="196" width="26" height="6" fill="#ff2bd6" class="eye"/>
+            <!-- waveform -->
+            <polyline points="40,330 70,330 80,312 92,346 104,318 116,336 128,322 140,340 150,300 160,340 172,322 184,336 196,318 208,346 220,312 230,330 260,330" fill="none" stroke="#b6ff3b" stroke-width="2"/>
+          </svg>
+          <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
+          <span class="frame-corner bl"></span><span class="frame-corner br"></span>
+          <span class="frame-label">REC ● 126 BPM</span>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-count="126">0</span><span class="stat-label">BPM</span></div>
+        <div class="stat"><span class="stat-num" data-count="42">0</span><span class="stat-label">Warehouses</span></div>
+        <div class="stat"><span class="stat-num" data-count="1337">0</span><span class="stat-label">Elves online</span></div>
+        <div class="stat"><span class="stat-num" data-count="9999">0</span><span class="stat-label">Hours of fog</span></div>
+      </div>
+    </section>
+
+    <!-- DR. FOSS -->
+    <section class="section" id="drfoss">
+      <div class="section-head reveal">
+        <span class="section-num">00</span>
+        <h2>The oracle: Dr. Foss</h2>
+      </div>
+      <div class="foss-grid">
+        <div class="foss-photo reveal" aria-label="Dr. Foss press photo placeholder">
+          <!-- Replace with: <img src="assets/img/drfoss/press.jpg" alt="Dr. Foss"> -->
+          <span class="foss-initials">DR.<br>FOSS</span>
+          <span class="foss-photo-note">Press photo coming</span>
+        </div>
+        <div class="foss-bio reveal">
+          <p class="foss-lead">Dr. Foss is the alias of Thomas Foss, a Norway-based songwriter and producer and the oracle at the heart of DARKDROOP.</p>
+          <p>Folk warmth meets machine logic: the lyrics are written by hand, the tracks built with machines, AI included. His archive runs past 1,600 SoundCloud uploads, from rave and hardtrance to ambient, rap and country. Since 2025 his releases have reached Spotify and Apple Music, from the album <em>Enjoy The World</em> to <em>Now We Rise</em> and a run of collaborations with TheDieselman.</p>
+          <p class="foss-motto">No label. No rules. Some sleep.</p>
+          <blockquote class="foss-quote">“We coded fire in a basement room / Now it light the skyline neon bloom”<cite>Dr. Foss, “On raw human feeling”</cite></blockquote>
+          <div class="links">
+            <a href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener">SoundCloud</a>
+            <a href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener">Spotify</a>
+            <a href="https://www.instagram.com/flowbyfoss" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.youtube.com/@Dr.FossOfficial" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://linktr.ee/dr.foss.music" target="_blank" rel="noopener">All links</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTEN -->
+    <section class="section" id="listen">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2>Listen</h2>
+      </div>
+      <div class="listen-grid">
+        <div class="embed reveal">
+          <h3>Featured: Feeling Machine</h3>
+          <iframe title="Dr. Foss – Feeling Machine on SoundCloud" height="166" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/feeling-machine&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/feeling-machine" target="_blank" rel="noopener">Open on SoundCloud →</a>
+        </div>
+        <div class="embed reveal">
+          <h3>Now move (Part one)</h3>
+          <iframe title="Dr. Foss – Now move on SoundCloud" height="166" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/now-move-rave00a-part-one-4&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/now-move-rave00a-part-one-4" target="_blank" rel="noopener">Open on SoundCloud →</a>
+        </div>
+        <div class="embed embed-wide reveal">
+          <h3>Rave / Energy set</h3>
+          <iframe title="Dr. Foss – Rave / Energy set on SoundCloud" height="450" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/sets/rave00a&color=%23ff2bd6&auto_play=false&visual=true"></iframe>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/sets/rave00a" target="_blank" rel="noopener">Open the set on SoundCloud →</a>
+        </div>
+        <div class="embed reveal">
+          <h3>Spotify</h3>
+          <iframe title="Dr. Foss on Spotify" height="352" loading="lazy" style="border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/artist/3XJYFBm8Te6aVpnKUzeMnI?utm_source=generator&theme=0"></iframe>
+          <a class="embed-link" href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener">Open on Spotify →</a>
+        </div>
+        <div class="embed reveal">
+          <h3>Video: Enjoy The Sun</h3>
+          <div class="video"><iframe title="Dr. Foss – Enjoy The Sun" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen src="https://www.youtube-nocookie.com/embed/MBltd7oH82M"></iframe></div>
+          <a class="embed-link" href="https://www.youtube.com/@Dr.FossOfficial" target="_blank" rel="noopener">Dr. Foss on YouTube →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFEST -->
+    <section class="section" id="manifest">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2>Manifest</h2>
+      </div>
+      <div class="manifest-grid">
+        <article class="card reveal">
+          <h3>Voice of a poet</h3>
+          <p>Every drop starts as a folk melody hummed in a dark forest, then gets pushed through cold circuits until it bends.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Mind of a system</h3>
+          <p>Dr. Foss runs the floor like an oracle: filters, feedback and four-on-the-floor, all tuned by machine logic.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Body of the crowd</h3>
+          <p>No VIP, no phones up front. Just fog, strobes and a kick drum that keeps time until 04:00.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TERMINAL -->
+    <section class="section" id="terminal">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2>Signal</h2>
+      </div>
+      <div class="terminal reveal">
+        <div class="terminal-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="terminal-title">elf@darkdroop:~/signal</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="t-dim">$</span> ./connect --node=underground</p>
+          <p class="t-green">handshake ok · tunnel open</p>
+          <p><span class="t-dim">$</span> tail -f /var/log/floor</p>
+          <p id="terminal-typing" class="typing"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRAINS -->
+    <section class="section" id="strains">
+      <div class="section-head reveal">
+        <span class="section-num">04</span>
+        <h2>Strains</h2>
+      </div>
+      <p class="section-lead reveal">Sound strains cultivated in the basement. Each one bred for a different hour of the night.</p>
+      <div class="strains">
+        <div class="strain reveal">
+          <div class="strain-top"><h3>Fog Bass</h3><span class="tag">23:00</span></div>
+          <p>Sub-heavy, slow bloom. Warms the room up.</p>
+          <div class="meter"><span class="meter-label">Depth</span><div class="meter-track"><div class="meter-bar" data-width="92"></div></div></div>
+        </div>
+        <div class="strain reveal">
+          <div class="strain-top"><h3>Neon Knave</h3><span class="tag magenta">01:00</span></div>
+          <p>Acid lines and broken hats. Firewall breaker.</p>
+          <div class="meter"><span class="meter-label">Energy</span><div class="meter-track"><div class="meter-bar" data-width="78"></div></div></div>
+        </div>
+        <div class="strain reveal">
+          <div class="strain-top"><h3>Elder Prayer</h3><span class="tag cyan">03:00</span></div>
+          <p>Choir pads over a steady kick. Hands up, eyes closed.</p>
+          <div class="meter"><span class="meter-label">Trance</span><div class="meter-track"><div class="meter-bar" data-width="85"></div></div></div>
+        </div>
+        <div class="strain reveal">
+          <div class="strain-top"><h3>Glass Vocal</h3><span class="tag lime">04:00</span></div>
+          <p>Fragile voice, hard drums. The last track before daylight.</p>
+          <div class="meter"><span class="meter-label">Melancholy</span><div class="meter-track"><div class="meter-bar" data-width="66"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="section-head reveal">
+        <span class="section-num">05</span>
+        <h2>Visions</h2>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-item reveal g1"><figcaption>Warehouse 07 · strobe</figcaption></figure>
+        <figure class="gallery-item reveal g2"><figcaption>Forest rave · fog</figcaption></figure>
+        <figure class="gallery-item reveal g3"><figcaption>Booth · Dr. Foss</figcaption></figure>
+        <figure class="gallery-item reveal g4"><figcaption>04:00 · last drop</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section class="section join" id="join">
+      <div class="section-head reveal">
+        <span class="section-num">06</span>
+        <h2>Join the underground</h2>
+      </div>
+      <p class="section-lead reveal">Coordinates go out 24 hours before each drop. Leave a signal.</p>
+      <form class="join-form reveal">
+        <input type="email" name="email" placeholder="your@signal.net" required aria-label="Email">
+        <button type="submit" class="btn btn-primary">Send signal</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>DARKDROOP © <span>MMXXVI</span> · Elf Underground · Music by <a href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener">Dr. Foss</a></p>
+  </footer>
+
+  <!-- AUDIO PLAYER -->
+  <div class="audio-player" id="audio-player">
+    <button class="player-play" id="player-play" aria-label="Play / pause">
+      <svg class="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+    </button>
+    <div class="player-info">
+      <span class="player-track">DR. FOSS</span>
+      <span class="player-bpm" id="player-bpm">— BPM</span>
+    </div>
+    <div class="player-viz" id="player-viz" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <input type="range" id="player-volume" class="player-volume" min="0" max="100" value="70" aria-label="Volume">
+  </div>
+
+  <script src="script.js"></script>
+  <script src="audio.js"></script>
 </body>
 </html>

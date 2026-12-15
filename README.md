@@ -1,33 +1,25 @@
-# DARKDROOP — launch package (three editions)
+# DARKDROOP — Moss Protocol flagship launch package
 
 ## Main public front door
-The root `index.html` is **Editorial Signal**, the selected main edition. `editions.html` is the edition directory. The other complete editions are in `01-neon-rave/` and `03-moss-protocol/`; each edition links back to the directory.
 
-## What is included
-- Editorial Signal as the root website and main landing page.
-- Neon Rave and Moss Protocol as complete alternate websites.
-- SoundCloud-first hero with the Feeling Machine embed and two follow actions: SoundCloud and Spotify.
-- Four-track listening section: Feeling Machine, Now move (RAVE00A, Part one), Autumn euforia and Easy Calm Listen.
-- RAVE / ENERGY SoundCloud set and confirmed Spotify artist embed.
-- Artist bio, approved lyric quote, link row, and the organic-growth positioning from the Dr. Foss growth plan.
-- Responsive styles, navigation, original local Web Audio demo, and an edition chooser.
-- `LAUNCH_CHECKLIST.md` with the remaining pre-publication tasks.
+The root `index.html` is the single selected DARKDROOP front door: Moss Protocol. `editions.html` remains an edition directory; Neon Rave and Editorial Signal remain optional alternate editions under their own folders.
 
-## Important content boundaries
-The growth plan states that SoundCloud automated checks were blocked. The Feeling Machine, Now move and RAVE / ENERGY URLs are included as supplied but must be tested in SoundCloud before publishing. Direct track URLs for Autumn euforia and Easy Calm Listen were not in the plan; those cards intentionally link to the Dr. Foss SoundCloud profile rather than inventing URLs.
+## Included
 
-The approved performance photo was referenced in the growth plan as `performance_iconosys.jpg`, with credit `Photo: Sigbjørn`, but the actual image file was not present in the supplied website ZIP or this working set. Add the original approved file before launch. The Instagram account `@flowbyfoss` was described as probable and must be confirmed before adding its public link. The official YouTube video slot remains pending an approved upload to `@Dr.FossOfficial`.
+- Moss Protocol as the root landing page, using the deep forest-green and warm-amber visual identity.
+- SoundCloud as the primary player, featuring “Feeling Machine” in the hero.
+- SoundCloud embeds for “Now move,” “Autumn euforia,” “Easy Calm Listen,” and the RAVE / ENERGY set.
+- Spotify as the secondary player and follow destination.
+- A compact active-links row for SoundCloud, Spotify, Instagram, YouTube, and DrFoss.fm Radio.
+- Artist bio, lyric quote, responsive styles, and two optional alternate editions.
+- A Linktree ordering recommendation in `LINK_HUB.md`.
 
-No private email address, private files, fabricated audience totals, bought engagement, or guaranteed-stream promotion is included. Reported listener figures are omitted from public copy.
+## Before public launch
+
+SoundCloud playback and destination URLs still need a manual check in SoundCloud. The approved performance photo referenced in the kit was not present in the archive, so the site uses its existing abstract DARKDROOP artwork. Confirm that `@flowbyfoss` remains the intended Instagram profile. The Linktree's official website link should be switched to the final DARKDROOP URL after this package is published.
+
+The public page no longer displays internal pre-launch notes or a competing local synth player. No domain, hosting account, or DNS settings have been changed.
 
 ## Preview locally
-From this directory run:
 
-```bash
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
-
-## Publish later
-When ready, publish the contents of this directory as the site root. The root `index.html` is the intended main page. No domain, hosting account, or DNS changes have been made.
+From this directory run `python3 -m http.server 8000`, then open `http://localhost:8000`. The root page opens Moss Protocol.

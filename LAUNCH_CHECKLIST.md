@@ -1,28 +1,25 @@
 # DARKDROOP — pre-publication checklist
 
-The package is prepared for review; it has **not** been published and no domain settings have been changed.
+Package status: prepared for review, **not published**. No domain or DNS settings have been changed.
 
 ## Required before public launch
-- [ ] Add the approved original `performance_iconosys.jpg` and display the credit `Photo: Sigbjørn` beside the bio. The image file was not included in the supplied website archive.
-- [ ] Test the supplied Feeling Machine SoundCloud URL in SoundCloud and confirm the embed plays.
-- [ ] Test the supplied Now move — RAVE00A, Part one SoundCloud URL and confirm the embed plays.
-- [ ] Test the supplied RAVE / ENERGY set URL and confirm the set embed plays.
-- [ ] Supply the direct SoundCloud URL for Autumn euforia.
-- [ ] Supply the direct SoundCloud URL for Easy Calm Listen.
-- [ ] Confirm whether `@flowbyfoss` is the current Instagram account; only then add the Instagram link.
-- [ ] Upload and approve a video on the official `@Dr.FossOfficial` channel before adding a video embed. The existing Enjoy The Sun video identified in the plan is on the auto-generated Topic channel.
-- [ ] Confirm all collaboration/label artwork rights and check the Behavior Recordings contract for Now We Rise before making rights claims or featuring affected material.
-- [ ] Check final copy, image crop, links, and mobile layout with Dr. Foss before publishing.
 
-## Already applied
-- [x] Editorial Signal is the root/main website.
-- [x] Neon Rave and Moss Protocol remain available as complete editions.
-- [x] All editions link to the edition directory.
-- [x] Feeling Machine is the first-listen hero player.
-- [x] The hero has only two follow actions: SoundCloud and Spotify.
-- [x] SoundCloud is the primary listening destination.
-- [x] Four focus-track slots and the RAVE / ENERGY set are present.
-- [x] Spotify artist embed uses the confirmed artist ID in the growth plan.
-- [x] Inflated/unverified audience metrics are not used in public copy.
-- [x] No private email address or private files are included.
-- [x] No bought plays, likes, follows, automated engagement, or guaranteed playlist placements are promoted.
+- [ ] Add the approved original `performance_iconosys.jpg` and credit “Photo: Sigbjørn,” if Thomas supplies the image and approval; it was not included in the archive.
+- [ ] Test the supplied Feeling Machine, Now move, Autumn euforia, Easy Calm Listen, and RAVE / ENERGY SoundCloud URLs in SoundCloud.
+- [ ] Confirm `@flowbyfoss` is the current Instagram account.
+- [ ] Publish the selected DARKDROOP page and record its final public URL.
+- [ ] Update Linktree's `Official Website` destination to the published DARKDROOP URL, then arrange the remaining links as specified in `LINK_HUB.md`.
+- [ ] Upload and approve a video on official `@Dr.FossOfficial` before adding a video embed.
+- [ ] Check collaboration/label artwork rights and the Behavior Recordings contract for Now We Rise before making rights claims.
+- [ ] Review copy, links, and mobile layout before publication.
+
+## Completed in this package
+
+- [x] Moss Protocol promoted to root `index.html` as the single selected front door.
+- [x] SoundCloud is the main hero player; the competing fixed synth demo was removed from the selected edition.
+- [x] Verified direct SoundCloud URLs added for the selected track embeds.
+- [x] Removed unsubstantiated Bandcamp and X links from the site's compact active-links row.
+- [x] Added Instagram and DrFoss.fm Radio links; retained Spotify and official YouTube.
+- [x] Removed internal pre-launch notes from the public page.
+- [x] Unverified audience totals and private contact details omitted.
+- [x] No bought engagement, bots, or guaranteed playlist placements promoted.

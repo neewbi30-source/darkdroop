@@ -119,11 +119,11 @@
   // Animate the signal console without interpreting any dynamic HTML.
   const terminalEl = document.getElementById('terminal-typing');
   const terminalLines = [
-    '[ORACLE] dr_foss: folk warmth meets machine logic. floor is ready.',
+    '[ARTIST] dr_foss: folk warmth meets machine logic. floor is ready.',
     '[ELF] basswitch: a new filter is moving through the tunnel.',
     '[SYS] signal encrypted. next transmission incoming...',
     '[ELF] neonknave: the low end is holding steady.',
-    '[ORACLE] dr_foss: voice of a poet. mind of a system. make it dance.',
+    '[ARTIST] dr_foss: voice of a poet. mind of a system. make it dance.',
     '[SYS] connection stable. the night is still young.'
   ];
   if (terminalEl && !reduceMotion) {

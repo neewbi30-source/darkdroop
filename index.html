@@ -3,17 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0a0c">
+  <meta name="theme-color" content="#f1eee7">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="description" content="DARKDROOP — Elf Underground. Warehouse bass, folk warmth, machine logic.">
-  <link rel="canonical" href="https://neewbi30-source.github.io/darkdroop/">
-  <title>DARKDROOP — Elf Underground</title>
+  <meta name="description" content="DARKDROOP — Elf Underground. A print-inspired DARKDROOP direction: considered typography, strong grid and warm paper.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DARKDROOP — Editorial Signal">
+  <meta property="og:description" content="Dr. Foss is a Norway-based songwriter and producer moving between rave, trance and ambient electronics.">
+  <meta name="color-scheme" content="light">
+  <title>DARKDROOP — Editorial Signal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="theme-editorial">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="scanlines" aria-hidden="true"></div>
   <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
   <div class="particles" id="particles" aria-hidden="true"></div>
@@ -24,20 +28,21 @@
     <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
       <span></span><span></span><span></span>
     </button>
-    <nav class="nav-menu" id="nav-menu">
+    <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
       <a href="#drfoss">Dr. Foss</a>
       <a href="#listen">Listen</a>
       <a href="#manifest">Manifest</a>
       <a href="#terminal">Signal</a>
       <a href="#strains">Strains</a>
       <a href="#gallery">Visions</a>
+      <a href="editions.html" aria-label="Browse all DARKDROOP editions">All editions</a>
       <a href="#join" class="nav-cta">Join</a>
     </nav>
   </header>
 
-  <main id="top">
+  <main id="main-content">
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="top">
       <div class="hero-inner">
         <div class="hero-text">
           <p class="eyebrow">// ELF UNDERGROUND · EST. IN THE FOG</p>
@@ -45,70 +50,49 @@
             <span class="line">DARK</span>
             <span class="line accent">DROOP</span>
           </h1>
-          <p class="hero-sub">Folk warmth meets machine logic. Warehouse bass for elves who never sleep.</p>
+          <p class="hero-sub">Dr. Foss is a Norway-based songwriter and producer moving between rave, trance and ambient electronics.</p>
+          <div class="hero-featured" aria-label="Featured track: Feeling Machine">
+            <div class="hero-featured-heading"><span>FIRST LISTEN</span><strong>Feeling Machine</strong></div>
+            <iframe title="Dr. Foss — Feeling Machine on SoundCloud" height="166" loading="eager" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/feeling-machine&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
+            <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/feeling-machine" target="_blank" rel="noopener noreferrer">Open Feeling Machine on SoundCloud ↗</a>
+            <p class="embed-note">Track URL supplied in the growth plan; verify playback in SoundCloud before publishing.</p>
+          </div>
           <div class="hero-actions">
-            <a href="#listen" class="btn btn-primary">Listen to Dr. Foss</a>
-            <a href="#terminal" class="btn btn-ghost">Read the signal</a>
+            <a href="https://soundcloud.com/thomas-foss-596744240" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Follow on SoundCloud <span aria-hidden="true">↗</span></a>
+            <a href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Follow on Spotify <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
-        <div class="hero-frame" id="hero-frame" aria-hidden="true">
-          <svg viewBox="0 0 300 360" class="elf-mark">
-            <defs>
-              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#ff2bd6"/>
-                <stop offset="1" stop-color="#23f0ff"/>
-              </linearGradient>
-            </defs>
-            <!-- hood -->
-            <path d="M150 20 L262 300 L38 300 Z" fill="none" stroke="url(#g1)" stroke-width="3"/>
-            <path d="M150 60 L232 285 L68 285 Z" fill="rgba(255,43,214,0.06)" stroke="rgba(35,240,255,0.35)" stroke-width="1"/>
-            <!-- ears -->
-            <path d="M92 190 L20 140 L100 215 Z" fill="none" stroke="#23f0ff" stroke-width="2"/>
-            <path d="M208 190 L280 140 L200 215 Z" fill="none" stroke="#23f0ff" stroke-width="2"/>
-            <!-- eyes -->
-            <rect x="112" y="196" width="26" height="6" fill="#ff2bd6" class="eye"/>
-            <rect x="162" y="196" width="26" height="6" fill="#ff2bd6" class="eye"/>
-            <!-- waveform -->
-            <polyline points="40,330 70,330 80,312 92,346 104,318 116,336 128,322 140,340 150,300 160,340 172,322 184,336 196,318 208,346 220,312 230,330 260,330" fill="none" stroke="#b6ff3b" stroke-width="2"/>
-          </svg>
-          <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
-          <span class="frame-corner bl"></span><span class="frame-corner br"></span>
-          <span class="frame-label">REC ● 126 BPM</span>
+        <div class="hero-frame hero-editorial-note" aria-label="DARKDROOP edition artwork">
+          <span class="hero-note-kicker">DARKDROOP / FIELD NOTE 001</span>
+          <span class="hero-note-mark">DF</span>
+          <span class="hero-note-caption">REAL MUSIC. REAL LISTENERS.<br>NO ARTIFICIAL NUMBERS.</span>
         </div>
       </div>
 
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num" data-count="126">0</span><span class="stat-label">BPM</span></div>
-        <div class="stat"><span class="stat-num" data-count="42">0</span><span class="stat-label">Warehouses</span></div>
-        <div class="stat"><span class="stat-num" data-count="1337">0</span><span class="stat-label">Elves online</span></div>
-        <div class="stat"><span class="stat-num" data-count="9999">0</span><span class="stat-label">Hours of fog</span></div>
-      </div>
     </section>
 
     <!-- DR. FOSS -->
-    <!-- Dr. Foss bio approved by Thomas Foss, 15 Dec 2026 (relayed by Sigbjørn). Press photo credit: Photo: Sigbjørn. -->
     <section class="section" id="drfoss">
       <div class="section-head reveal">
         <span class="section-num">00</span>
         <h2>The oracle: Dr. Foss</h2>
       </div>
       <div class="foss-grid">
-        <figure class="foss-photo reveal">
-          <img src="assets/img/drfoss/press.jpg" alt="Dr. Foss" loading="lazy">
-          <figcaption class="foss-photo-note">Photo: Sigbjørn</figcaption>
-        </figure>
+        <div class="foss-photo reveal" role="img" aria-label="Dr. Foss press photo"><img src="assets/img/drfoss/press.jpg" alt="Dr. Foss" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+          <span class="foss-photo-note">DR. FOSS · ARTIST / PRODUCER · NORWAY · Photo: Sigbjørn</span>
+        </div>
         <div class="foss-bio reveal">
-          <p class="foss-lead">Dr. Foss is the alias of Thomas Foss, a Norway-based songwriter and producer and the oracle at the heart of DARKDROOP.</p>
-          <p>Folk warmth meets machine logic: the lyrics are written by hand, the tracks built with machines, AI included. His archive runs past 1,600 SoundCloud uploads, from rave and hardtrance to ambient, rap and country. Since 2025 his releases have reached Spotify and Apple Music, from the album <em>Enjoy The World</em> to <em>Now We Rise</em> and a run of collaborations with TheDieselman.</p>
+          <p class="foss-lead">Dr. Foss is the artist name of Thomas Foss, a Norway-based songwriter and producer.</p>
+          <p>His music moves across rave, trance, ambient and other electronic sounds. Lyrics are written by Thomas; production is machine-assisted, including the use of AI. Releases include <em>Enjoy The World</em> and <em>Best of Dr. Foss Vol. 1</em>. The aim is simple: build a real community of returning listeners through music, not inflated numbers.</p>
           <p class="foss-motto">No label. No rules. Some sleep.</p>
           <blockquote class="foss-quote">“We coded fire in a basement room / Now it light the skyline neon bloom”<cite>Dr. Foss, “On raw human feeling”</cite></blockquote>
           <div class="links">
-            <a href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener">SoundCloud</a>
-            <a href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener">Spotify</a>
-            <a href="https://www.instagram.com/flowbyfoss" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.youtube.com/@Dr.FossOfficial" target="_blank" rel="noopener">YouTube</a>
-            <a href="https://linktr.ee/dr.foss.music" target="_blank" rel="noopener">All links</a>
+            <a href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener noreferrer">SoundCloud</a>
+            <a href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener noreferrer">Spotify</a>
+            <a href="https://www.youtube.com/@Dr.FossOfficial" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://drfoss.bandcamp.com" target="_blank" rel="noopener noreferrer">Bandcamp</a>
+            <a href="https://x.com/DrFossMusic" target="_blank" rel="noopener noreferrer">X</a>
           </div>
         </div>
       </div>
@@ -124,27 +108,40 @@
         <div class="embed reveal">
           <h3>Featured: Feeling Machine</h3>
           <iframe title="Dr. Foss – Feeling Machine on SoundCloud" height="166" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/feeling-machine&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
-          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/feeling-machine" target="_blank" rel="noopener">Open on SoundCloud →</a>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/feeling-machine" target="_blank" rel="noopener noreferrer">Open on SoundCloud →</a>
+          <p class="embed-note">SoundCloud track URL supplied in the growth plan; verify in SoundCloud before launch.</p>
         </div>
         <div class="embed reveal">
-          <h3>Now move (Part one)</h3>
-          <iframe title="Dr. Foss – Now move on SoundCloud" height="166" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/now-move-rave00a-part-one-4&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
-          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/now-move-rave00a-part-one-4" target="_blank" rel="noopener">Open on SoundCloud →</a>
+          <h3>Now move — RAVE00A, Part one</h3>
+          <iframe title="Dr. Foss – Now move, Part one on SoundCloud" height="166" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/now-move-rave00a-part-one-4&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/now-move-rave00a-part-one-4" target="_blank" rel="noopener noreferrer">Open on SoundCloud →</a>
+          <p class="embed-note">SoundCloud track URL supplied in the growth plan; verify in SoundCloud before launch.</p>
+        </div>
+        <div class="embed reveal">
+          <h3>Autumn euforia</h3>
+          <p>Track selected for the DARKDROOP four-track rotation. Its direct SoundCloud URL has not yet been supplied or verified.</p>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener noreferrer">Find Dr. Foss on SoundCloud →</a>
+        </div>
+        <div class="embed reveal">
+          <h3>Easy Calm Listen</h3>
+          <p>Chill selection for the DARKDROOP four-track rotation. Its direct SoundCloud URL has not yet been supplied or verified.</p>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener noreferrer">Find Dr. Foss on SoundCloud →</a>
         </div>
         <div class="embed embed-wide reveal">
-          <h3>Rave / Energy set</h3>
-          <iframe title="Dr. Foss – Rave / Energy set on SoundCloud" height="450" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/sets/rave00a&color=%23ff2bd6&auto_play=false&visual=true"></iframe>
-          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/sets/rave00a" target="_blank" rel="noopener">Open the set on SoundCloud →</a>
+          <h3>RAVE / ENERGY — full set</h3>
+          <iframe title="Dr. Foss – RAVE / ENERGY set on SoundCloud" height="450" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/thomas-foss-596744240/sets/rave00a&color=%23ff2bd6&auto_play=false&visual=true"></iframe>
+          <a class="embed-link" href="https://soundcloud.com/thomas-foss-596744240/sets/rave00a" target="_blank" rel="noopener noreferrer">Open the set on SoundCloud →</a>
+          <p class="embed-note">Set URL supplied in the growth plan; verify in SoundCloud before launch.</p>
         </div>
         <div class="embed reveal">
-          <h3>Spotify</h3>
-          <iframe title="Dr. Foss on Spotify" height="352" loading="lazy" style="border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/artist/3XJYFBm8Te6aVpnKUzeMnI?utm_source=generator&theme=0"></iframe>
-          <a class="embed-link" href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener">Open on Spotify →</a>
+          <h3>Dr. Foss on Spotify</h3>
+          <iframe title="Dr. Foss artist profile on Spotify" height="352" loading="lazy" style="border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/artist/3XJYFBm8Te6aVpnKUzeMnI?utm_source=generator&theme=0"></iframe>
+          <a class="embed-link" href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener noreferrer">Open on Spotify →</a>
         </div>
         <div class="embed reveal">
-          <h3>Video: Enjoy The Sun</h3>
-          <div class="video"><iframe title="Dr. Foss – Enjoy The Sun" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen src="https://www.youtube-nocookie.com/embed/MBltd7oH82M"></iframe></div>
-          <a class="embed-link" href="https://www.youtube.com/@Dr.FossOfficial" target="_blank" rel="noopener">Dr. Foss on YouTube →</a>
+          <h3>Official video</h3>
+          <p>The video slot will be added after a video is uploaded to the official <strong>@Dr.FossOfficial</strong> channel and approved for public release. The existing “Enjoy The Sun” upload is on the auto-generated Topic channel, so it is not embedded here.</p>
+          <a class="embed-link" href="https://www.youtube.com/@Dr.FossOfficial" target="_blank" rel="noopener noreferrer">Visit the official YouTube channel →</a>
         </div>
       </div>
     </section>
@@ -240,36 +237,44 @@
     <section class="section join" id="join">
       <div class="section-head reveal">
         <span class="section-num">06</span>
-        <h2>Join the underground</h2>
+        <h2>Stay in the signal</h2>
       </div>
-      <p class="section-lead reveal">Coordinates go out 24 hours before each drop. Leave a signal.</p>
-      <form class="join-form reveal">
-        <input type="email" name="email" placeholder="your@signal.net" required aria-label="Email">
-        <button type="submit" class="btn btn-primary">Send signal</button>
-      </form>
+      <p class="section-lead reveal">New releases and selected transmissions from Dr. Foss. Follow the channels below for real updates and direct support.</p>
+      <div class="join-actions reveal">
+        <a class="btn btn-primary" href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener noreferrer">Follow on SoundCloud <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://open.spotify.com/artist/3XJYFBm8Te6aVpnKUzeMnI" target="_blank" rel="noopener noreferrer">Follow on Spotify <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://drfoss.bandcamp.com" target="_blank" rel="noopener noreferrer">Support on Bandcamp <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
+  <section class="section launch-notes" aria-label="Site information">
+    <p><strong>Before launch:</strong> confirm whether @flowbyfoss is the current Instagram account before adding its link; verify the Feeling Machine, Now move and RAVE / ENERGY SoundCloud URLs; add direct URLs for Autumn euforia and Easy Calm Listen; and upload an approved video to @Dr.FossOfficial when ready. The approved performance photo (performance_iconosys.jpg) still needs to be added to the site files; the image itself was not included in the supplied website archive. Credit it “Photo: Sigbjørn”.</p>
+  </section>
+
   <footer class="footer">
-    <p>DARKDROOP © <span>MMXXVI</span> · Elf Underground · Music by <a href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener">Dr. Foss</a></p>
+    <p>DARKDROOP © <span data-year>2026</span> · Elf Underground · Music by <a href="https://soundcloud.com/thomas-foss-596744240" target="_blank" rel="noopener noreferrer">Dr. Foss</a></p>
+    <a class="back-to-top" href="#top">Back to top ↑</a>
   </footer>
 
   <!-- AUDIO PLAYER -->
   <div class="audio-player" id="audio-player">
-    <button class="player-play" id="player-play" aria-label="Play / pause">
+    <button class="player-play" id="player-play" type="button" aria-label="Play DARKDROOP synth demo" aria-pressed="false">
       <svg class="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>
       <svg class="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
     </button>
     <div class="player-info">
-      <span class="player-track">DR. FOSS</span>
-      <span class="player-bpm" id="player-bpm">— BPM</span>
+      <span class="player-track" id="player-track">FOG ENGINE · LIVE SYNTH</span>
+      <span class="player-bpm" id="player-bpm">126 BPM · ORIGINAL DEMO</span>
     </div>
     <div class="player-viz" id="player-viz" aria-hidden="true">
       <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
       <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
     </div>
-    <input type="range" id="player-volume" class="player-volume" min="0" max="100" value="70" aria-label="Volume">
+    <label class="volume-control"><span class="sr-only">Player volume</span><input type="range" id="player-volume" class="player-volume" min="0" max="100" value="70" aria-label="Volume"></label>
+    <span class="sr-only" id="player-status" role="status" aria-live="polite">Audio is stopped.</span>
   </div>
+  <noscript><p class="noscript-note">The page content works without JavaScript. The audio demo and motion effects need JavaScript enabled.</p></noscript>
 
   <script src="script.js"></script>
   <script src="audio.js"></script>
